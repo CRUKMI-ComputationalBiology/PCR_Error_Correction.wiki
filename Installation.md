@@ -1,4 +1,4 @@
-# 1. Installation of dependent libraries 
+## 1. Installation of two dependent libraries 
 ### 1.1 MapReduce-MPI C++ Library
 
 _PEC_ algorithm is implemented within [MapReduce-MPI C++ Library] (http://mapreduce.sandia.gov/) to parallelise the computation using High Performance Computing system. You must download and install the library on your system from [download page](http://www.sandia.gov/~sjplimp/download.html). Note that the instruction on the installation of MapReduce-MPI C++ Library can be found on its website.
@@ -8,3 +8,13 @@ _PEC_ algorithm is implemented within [MapReduce-MPI C++ Library] (http://mapred
 ### 1.2 zlib
 
 _PEC_ algorithm is dependent on **zlib** (http://www.zlib.net/). You must download and install the library on your system [download page](http://www.zlib.net/). Note that the installation on the installation of zlib Library can be found on its website.
+
+***
+
+## 2 Getting the code
+
+The recommended installation process for _PEC_ algorithm is [git] (http://www.git.org). After installing _git_, go into the directory of your choice and simply type on your command line environment as follow:
+
+**_git clone https://github.com/kimosaby2001/MR-Inchworm_**
+
+This will create a directory, _PCR_Error_Correction/_

@@ -17,4 +17,4 @@ The recommended installation process for _PEC_ algorithm is [git] (http://www.gi
 
 **_git clone https://github.com/CRUKMI-ComputationalBiology/PCR_Error_Correction.git_**
 
-This will create a directory, _PCR_Error_Correction/_
+This will create the following directory on your working directory, _PCR_Error_Correction/_

@@ -5,7 +5,7 @@ _PEC_ algorithm is implemented within [MapReduce-MPI C++ Library] (http://mapred
 
 ### 1.2 zlib
 
-_PEC_ algorithm is dependent on **zlib** (http://www.zlib.net/). You must download and install the library on your system [download page](http://www.zlib.net/). Note that the installation on the installation of zlib Library can be found on its website.
+_PEC_ algorithm is dependent on **zlib** library (http://www.zlib.net/). You must download and install the library on your system [download page](http://www.zlib.net/). Note that the installation on the installation of zlib library can be found on its website.
 
 ***
 

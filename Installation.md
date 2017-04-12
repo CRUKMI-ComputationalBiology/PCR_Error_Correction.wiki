@@ -15,6 +15,6 @@ _PEC_ algorithm is dependent on **zlib** (http://www.zlib.net/). You must downlo
 
 The recommended installation process for _PEC_ algorithm is [git] (http://www.git.org). After installing _git_, go into the directory of your choice and simply type on your command line environment as follow:
 
-**_git clone https://github.com/kimosaby2001/MR-Inchworm_**
+**_git clone https://github.com/CRUKMI-ComputationalBiology/PCR_Error_Correction.git_**
 
 This will create a directory, _PCR_Error_Correction/_

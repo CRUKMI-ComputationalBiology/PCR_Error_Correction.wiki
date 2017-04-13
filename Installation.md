@@ -1,9 +1,12 @@
 ## 1. Installation of two dependent libraries 
-### 1.1 MapReduce-MPI C++ Library
+### 1.1 Open MPI Library
+_PEC_ algorithm require open-mpi version 1.6.5 to compile and run the code. You must install the the library from [download page](https://www.open-mpi.org/software/ompi/v1.6/).
+
+### 1.2 MapReduce-MPI C++ Library
 
 _PEC_ algorithm is implemented within [MapReduce-MPI C++ Library] (http://mapreduce.sandia.gov/) to parallelise the computation using High Performance Computing system. You must download and install the library on your system from [download page](http://www.sandia.gov/~sjplimp/download.html). Note that the instruction on the installation of MapReduce-MPI C++ Library can be found on its website.
 
-### 1.2 zlib
+### 1.3 zlib
 
 _PEC_ algorithm is dependent on **zlib** library (http://www.zlib.net/). You must download and install the library on your system [download page](http://www.zlib.net/). Note that the installation on the installation of zlib library can be found on its website.
 

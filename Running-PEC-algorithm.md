@@ -10,6 +10,7 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
 **output_filename.bam** 
 
+***
 
 ### 2. Usage information including input parameters
 
@@ -43,6 +44,9 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
 ** *Please note input files have to be pair-end reads up to four lanes; at least pair-end read datasets from single lane is required; the software can accept pair-end read datasets up to four lanes**
 
+***
+
+### 3. Running PEC software using test pair-end read datasets
 
 
 

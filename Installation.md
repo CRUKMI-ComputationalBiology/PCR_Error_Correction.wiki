@@ -36,8 +36,12 @@ You must put your include directory and library file into the first four lines o
 
 **Zlib_LIB = /YOUR_ZLIB_DIR/lib/libz.a**
 
-After the modification of **PEC_MapReduce/Makefile.mpicc**, enter the main PCR_Error_Correction directory and simply type and run:
+After the modification of **PEC_MapReduce/Makefile.mpicc**, enter the main PCR_Error_Correction directory and simply type and run the following command:
 
 **make**
 
 This will do the installation, provided that you have successfully installed zlib and MapReduce-MPI C++ libraries.
+
+To remove the installed execute files and compiled object files, simple type and run the following command:
+
+**make clean**

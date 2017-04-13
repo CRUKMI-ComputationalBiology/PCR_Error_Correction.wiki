@@ -36,4 +36,4 @@ After the modification of **PEC_MapReduce/Makefile.mpicc**, enter the main PCR_E
 
 **make**
 
-This will do the installation, provided that you have successfully installed zlib and MapReduce-MPI C++ and libraries.
+This will do the installation, provided that you have successfully installed zlib and MapReduce-MPI C++ libraries.

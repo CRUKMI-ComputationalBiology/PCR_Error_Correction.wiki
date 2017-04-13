@@ -14,4 +14,6 @@ The details of input parameters can be found at the next section.
 
 ***
 
-### 2. Usage info including input parameters
+### 2. Usage info. including input parameters
+
+2.1 Two depenedent softwares are needed to run PEC alorithm: bwa <http://bio-bwa.sourceforge.net/> and samtools

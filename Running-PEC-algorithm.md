@@ -57,6 +57,8 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
 **PCR_Error_Correction.pl --CPU 30 --input1_L1 test_pec_R1.fq --input2_L1 read_2.fq --output $Data_Name --page_size 500 --KMER_SIZE 30 --MAQ 10**
 
+** Please note this test run requres about 120 GB of memory.
+
 
 
 

@@ -48,5 +48,13 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
 ### 3. Running PEC software using test pair-end read datasets
 
+3.1 The input pair-end read datasets for run test can be found in the following directory:
+
+**Your_PEC_Software_Installed_Directory/TestData/test_pec_R1.fq**
+**Your_PEC_Software_Installed_Directory/TestData/test_pec_R2.fq**
+
+3.2 PEC software using test datasets using 30 cores can be run as follows:
+
+
 
 

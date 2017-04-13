@@ -42,6 +42,6 @@ After the modification of **PEC_MapReduce/Makefile.mpicc**, enter the main PCR_E
 
 This will do the installation, provided that you have successfully installed zlib and MapReduce-MPI C++ libraries.
 
-To remove the installed execute files and compiled object files, simple type and run the following command:
+To remove the installed execute file and compiled object files, simple type and run the following command:
 
 **make clean**

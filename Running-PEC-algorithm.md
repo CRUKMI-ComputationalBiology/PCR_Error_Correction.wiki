@@ -18,4 +18,6 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
 2.2 It is assumed that PEC software is run on multiple cores using MPI library on your system. The information for input parameters are listed as follows:
 
-* --CPU `int`                     : number of cores
+* --CPU `int`                     : number of processes
+* --output `string`               : output bam filename without ".bam"
+

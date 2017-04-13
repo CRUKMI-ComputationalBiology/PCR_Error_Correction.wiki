@@ -23,7 +23,12 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 * --Ref    `string`                  : reference sequence in fasta format
 * --ftype  `string`                  : read file format (fq or fa)
 
-**<Input files have to be pair-end reads up to four lanes; at least pair-end read datasets from single lane is required; the software can accept pair-end read datasets up to four lanes>**
+* --page_size `int`                  : size of memory (in Mbytes, default is 1024) allocation of MapReduce C++ object
+* --KMER_SIZE `int`                  : k-mer size for sequence assembly step in PEC algorithm (default is 30)
+* --MAQ       `int`                  : cutoff value (default is 10) of mapping quality from BWA aligner
+* --SM        `string`               : sample name for the input dataset 
+
+**<Please note input files have to be pair-end reads up to four lanes; at least pair-end read datasets from single lane is required; the software can accept pair-end read datasets up to four lanes>**
 * --input1_L1 `string`               : input filename of read1 from first lane of NGS machine
 * --input2_L1 `string`               : input filename of read2 from first lane of NGS machine
 
@@ -37,8 +42,5 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 * --input2_L4 `string`               : input filename of read2 from fourth lane of NGS machine
 
 
-* --page_size `int`                  : size of memory (in Mbytes, default is 1024) allocation of MapReduce C++ object
-* --KMER_SIZE `int`                  : k-mer size for sequence assembly step in PEC algorithm (default is 30)
-* --MAQ       `int`                  : cutoff value (default is 10) of mapping quality from BWA aligner
-* --SM        `string`               : sample name for the input dataset 
+
 

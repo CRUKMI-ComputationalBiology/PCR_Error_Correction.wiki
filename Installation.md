@@ -19,3 +19,21 @@ The recommended installation process for _PEC_ algorithm is [git] (http://www.gi
 **_git clone https://github.com/CRUKMI-ComputationalBiology/PCR_Error_Correction.git_**
 
 This will create the following directory on your working directory, _PCR_Error_Correction/_
+
+***
+
+## 3 Compiling the code
+
+Before compiling the MapReduce-Inchworm code, you have to modify one of Makefiles to locate the include directory and library file for MapReduce-MPI C++ library. The location of the Makefile is located at **PEC_MapReduce/Makefile.mpicc**.
+
+You must put your include directory and library file into the first two lines of the file as follows,
+
+**INC_DIR = YOUR_MapReduceLIB_DIR/**
+
+**MR_LIB = YOUR_MapReduceLIB_DIR/libmrmpi_xxxxx.a**
+
+After the modification of **PEC_MapReduce/Makefile.mpicc**, enter the main PCR_Error_Correction directory and simply type and run:
+
+**make**
+
+This will do the installation, provided that you have successfully installed zlib and MapReduce-MPI C++ and libraries.

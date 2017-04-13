@@ -10,7 +10,6 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
 **output_filename.bam** 
 
-***
 
 ### 2. Usage information including input parameters
 
@@ -28,9 +27,7 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 * --MAQ       `int`                  : cutoff value (default is 10) of mapping quality from BWA aligner
 * --SM        `string`               : sample name for the input dataset 
 
-
-***
-
+   *following is input filenames as pair-end reads
 
 * --input1_L1 `string`               : input filename of read1 from first lane of NGS machine
 * --input2_L1 `string`               : input filename of read2 from first lane of NGS machine

@@ -48,14 +48,11 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
 ### 3. Running PEC software using test pair-end read datasets
 
-3.1 The input pair-end read datasets for run test can be found in the following directory:
-
-**Your_PEC_Software_Installed_Directory/TestData/test_pec_R1.fq**
-**Your_PEC_Software_Installed_Directory/TestData/test_pec_R2.fq**
+3.1 The input pair-end read datasets for run test can be found in TestData/ directory in the main installation directory.
 
 3.2 PEC software using test datasets (using 32 processors, 500MB for page size, 10 for mapping quality) can be run as follows:
 
-**PCR_Error_Correction.pl --CPU 32 --input1_L1 test_pec_R1.fq --input2_L1 read_2.fq --output "Your_Output_File_Name" --page_size 500 --KMER_SIZE 30 --MAQ 10 --ftype fq --Ref reference_sequence.fasta**
+**PCR_Error_Correction.pl --CPU 32 --input1_L1 test_pec_R1.fq --input2_L1 test_pec_R2.fq --output "Your_Output_File_Name" --page_size 500 --KMER_SIZE 30 --MAQ 10 --ftype fq --Ref reference_sequence.fasta**
 
 ** Please note this test run requres about 120 GB of memory.
 

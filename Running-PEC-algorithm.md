@@ -14,10 +14,10 @@ The details of input parameters can be found at the next section.
 
 ***
 
-### 2. Usage info. including input parameters
+### 2. Usage information including input parameters
 
 2.1 Two depenedent softwares are needed to run PEC alorithm: bwa (<http://bio-bwa.sourceforge.net/>) and samtools (<http://samtools.sourceforge.net/>). You must make sure these two softwares are installed and available in your system.
 
-**
+2.2 It is assumed that PEC software is run on multiple cores using MPI library on your system. The information for input parameters are listed as follows:
 
-2.2 It is assumed that MapReduce-Inchworm is run on multiple cores using MPI library on your system. The info for input parameters are listed as follows:
+* --CPU `int`                     : number of cores

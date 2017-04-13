@@ -53,9 +53,9 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 **Your_PEC_Software_Installed_Directory/TestData/test_pec_R1.fq**
 **Your_PEC_Software_Installed_Directory/TestData/test_pec_R2.fq**
 
-3.2 PEC software using test datasets using 30 cores can be run as follows:
+3.2 PEC software using test datasets (using 30 processors, 500MB for page size, 10 for mapping quality) can be run as follows:
 
-**PCR_Error_Correction.pl --CPU 50 --input1_L1 test_pec_R1.fq --input2_L1 read_2.fq
+**PCR_Error_Correction.pl --CPU 30 --input1_L1 test_pec_R1.fq --input2_L1 read_2.fq --output $Data_Name --page_size 500 --KMER_SIZE 30 --MAQ 10**
 
 
 

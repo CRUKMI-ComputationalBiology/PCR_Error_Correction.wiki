@@ -8,4 +8,6 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
 The details of input parameters can be found at the next section.
 
-1.2 The output file can be found in your working directory as:output_filename.bam 
+1.2 The output file can be found in your working directory as:
+
+**output_filename.bam** 

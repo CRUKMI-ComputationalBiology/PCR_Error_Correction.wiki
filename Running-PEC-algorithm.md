@@ -4,7 +4,7 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
 1.1 Run PEC software as follow (The details of input parameters can be found at the next section.):
 
-**PCR_Error_Correction.pl --CPU --input1_L1 read_1.fq --input2_L1 read_2.fq --ftype fq --Ref Homo_sapiens_assembly19.fasta --output output_filename --KMER_SIZE 30 __MAQ 15** 
+**PCR_Error_Correction.pl --CPU 50 --input1_L1 read_1.fq --input2_L1 read_2.fq --ftype fq --Ref Homo_sapiens_assembly19.fasta --output output_filename --KMER_SIZE 30 __MAQ 15** 
 
 1.2 The output file can be found in your working directory as:
 
@@ -54,6 +54,8 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 **Your_PEC_Software_Installed_Directory/TestData/test_pec_R2.fq**
 
 3.2 PEC software using test datasets using 30 cores can be run as follows:
+
+**PCR_Error_Correction.pl --CPU 50 --input1_L1 test_pec_R1.fq --input2_L1 read_2.fq
 
 
 

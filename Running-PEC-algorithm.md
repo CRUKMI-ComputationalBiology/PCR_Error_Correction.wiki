@@ -11,3 +11,7 @@ The details of input parameters can be found at the next section.
 1.2 The output file can be found in your working directory as:
 
 **output_filename.bam** 
+
+***
+
+### 2. Usage info including input parameters

@@ -29,6 +29,8 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 * --SM        `string`               : sample name for the input dataset 
 
 
+
+
 * --input1_L1 `string`               : input filename of read1 from first lane of NGS machine
 * --input2_L1 `string`               : input filename of read2 from first lane of NGS machine
 

@@ -3,7 +3,7 @@
 
 _PEC_ algorithm is a novel algorithm for reducing both sequencing and PCR errors by exploiting the redundancy in sequencing data that arises when multiple PCR amplicons derived from the same initial DNA fragment. 
 
-Since these duplicate reads can confound statistical analyses, they are typically discarded following alignment, leaving only a single read presumed to represent the original cfDNA fragment. Based on the assumption that the likelihood of two read fragments incorporating exactly the same genomic region is small, _PEC_ identifies all reads with the same 5' end (taking into account strandedness) and constructs the consensus sequence for each set of PCR duplicates by performing partial _de novo_ sequence assembly [1], while simultaneously identifying and correcting errors. 
+Since PCR duplicate reads can confound statistical analyses, they are typically discarded following alignment, leaving only a single read presumed to represent the original cfDNA fragment. Based on the assumption that the likelihood of two read fragments incorporating exactly the same genomic region is small, _PEC_ identifies all reads with the same 5' end (taking into account strandedness) and constructs the consensus sequence for each set of PCR duplicates by performing partial _de novo_ sequence assembly [1], while simultaneously identifying and correcting errors. 
 
 The algorithm is parallelised within MapReduce programming frame using MapReduce-MPI C++ Library [2].
 

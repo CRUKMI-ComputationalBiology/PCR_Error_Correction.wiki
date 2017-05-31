@@ -12,7 +12,7 @@ _PEC_ algorithm is dependent on **zlib** library (http://www.zlib.net/). You mus
 
 ### 1.4 Boost Library
 
-_PEC_ algorithm is dependent on **Boost** C++ library (http://www.boost.org/doc/libs/). You must download and install the library on your system.
+_PEC_ algorithm is dependent on **Boost** C++ library (http://www.boost.org/). You must download and install the library on your system.
 
 ***
 

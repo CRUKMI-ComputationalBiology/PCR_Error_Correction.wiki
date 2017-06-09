@@ -2,6 +2,8 @@
 ### 1.1 Open MPI Library
 _PEC_ algorithm require open-mpi version 1.6.5 to compile and run the code. You must install the the library from [download page](https://www.open-mpi.org/software/ompi/v1.6/) in your system.
 
+__Please note PEC software and MapReduce-MPI C++ Library were successfully compiled using intel MPI compiler as well.__
+
 ### 1.2 MapReduce-MPI C++ Library
 
 _PEC_ algorithm is implemented within [MapReduce-MPI C++ Library] (http://mapreduce.sandia.gov/) to parallelise the computation using High Performance Computing system. You must download and install the library on your system from [download page](http://www.sandia.gov/~sjplimp/download.html). Note that the instruction on the installation of MapReduce-MPI C++ Library can be found on its website.
@@ -14,7 +16,7 @@ _PEC_ algorithm is dependent on **zlib** library (http://www.zlib.net/). You mus
 
 _PEC_ algorithm utilizes BWA (http://bio-bwa.sourceforge.net/) to identify the PCR duplicates. You must download and install the software on your system.
 
- __Please note the reference genome should be in Fasta format and all the chromosome index should be "1, 2, 3, 4, ...., 21, X, Y, MT"__ in the heading.
+ __Please note the reference genome should be in Fasta format and all the chromosome index should be "1, 2, 3, 4, ...., 21, X, Y, MT" in the header line with ">"__.
 
 ### 1.5 samtools
 

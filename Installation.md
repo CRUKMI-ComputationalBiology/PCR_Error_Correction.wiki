@@ -10,17 +10,13 @@ _PEC_ algorithm is implemented within [MapReduce-MPI C++ Library] (http://mapred
 
 _PEC_ algorithm is dependent on **zlib** library (http://www.zlib.net/). You must download and install the library on your system [download page](http://www.zlib.net/). Note that the installation on the installation of zlib library can be found on its website.
 
-### 1.4 Boost Library
-
-_PEC_ algorithm is dependent on **Boost** C++ library (http://www.boost.org/). You must download and install the library on your system.
-
-### 1.5 Burrows-Wheeler Aligner (BWA)
+### 1.4 Burrows-Wheeler Aligner (BWA)
 
 _PEC_ algorithm utilizes BWA (http://bio-bwa.sourceforge.net/) to identify the PCR duplicates. You must download and install the software on your system.
 
  __Please note the reference genome should be in Fasta format and all the chromosome index should be "1, 2, 3, 4, ...., 21, X, Y, MT"__ in the heading.
 
-### 1.6 samtools
+### 1.5 samtools
 
 _PEC_ algorithm utilizes SAMtools (http://samtools.sourceforge.net/) at the last step for the output in bam format. You must download and install the software on your system.
 

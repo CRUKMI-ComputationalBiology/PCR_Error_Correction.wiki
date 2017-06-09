@@ -1,4 +1,4 @@
-## 1. Installation of dependent libraries 
+## 1. Installation of dependent libraries and application softwares
 ### 1.1 Open MPI Library
 _PEC_ algorithm require open-mpi version 1.6.5 to compile and run the code. You must install the the library from [download page](https://www.open-mpi.org/software/ompi/v1.6/) in your system.
 
@@ -13,6 +13,14 @@ _PEC_ algorithm is dependent on **zlib** library (http://www.zlib.net/). You mus
 ### 1.4 Boost Library
 
 _PEC_ algorithm is dependent on **Boost** C++ library (http://www.boost.org/). You must download and install the library on your system.
+
+### 1.5 Burrows-Wheeler Aligner (BWA)
+
+_PEC_ algorithm utilizes BWA (http://bio-bwa.sourceforge.net/) to identify the PCR duplicates. You must download and install the software on your system. Please note the Reference Genome should be in fasta format and all the chromosome index should be "1, 2, 3, 4, ...., 21, X, Y, MT".
+
+### 1.6 samtools
+
+_PEC_ algorithm utilizes SAMtools (http://samtools.sourceforge.net/) at the last step for the output in bam format. You must download and install the software on your system.
 
 ***
 

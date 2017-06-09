@@ -16,7 +16,7 @@ _PEC_ algorithm is dependent on **Boost** C++ library (http://www.boost.org/). Y
 
 ### 1.5 Burrows-Wheeler Aligner (BWA)
 
-_PEC_ algorithm utilizes BWA (http://bio-bwa.sourceforge.net/) to identify the PCR duplicates. You must download and install the software on your system. Please note the Reference Genome should be in fasta format and all the chromosome index should be "1, 2, 3, 4, ...., 21, X, Y, MT".
+_PEC_ algorithm utilizes BWA (http://bio-bwa.sourceforge.net/) to identify the PCR duplicates. You must download and install the software on your system. __Please note the Reference Genome should be in fasta format and all the chromosome index should be "1, 2, 3, 4, ...., 21, X, Y, MT"__.
 
 ### 1.6 samtools
 

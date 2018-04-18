@@ -4,7 +4,7 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
 1. Run PEC software as follow (See details of input parameters can be found at the next section):
 
-   * **PCR_Error_Correction.pl --CPU 50 --input_list Input_File_List.txt --ftype fq --PE_Single PE --Ref Homo_sapiens_assembly19.fasta --Target target.bed --output Output_Filename --KMER_SIZE 25 --MAQ 20 --Polising_Mode 2** 
+   * **PCR_Error_Correction.pl --CPU 50 --input_list Input_File_List.txt --ftype fq --PE_Single PE --Ref Homo_sapiens_assembly19.fasta --Target target.bed --output Output_Directory --KMER_SIZE 25 --MAQ 20 --Polising_Mode 2** 
 
 2. The output files can be found in your working directory as:
 
@@ -23,7 +23,7 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 2.2 It is assumed that PEC software is run on multiple cores using MPI library on your system. The information for input parameters are listed as follows:
 
 * --CPU    `int`                     : number of processes
-* --output `string`                  : output bam filename without ".bam"
+* --output `string`                  : output directory where output files are saved
 * --Ref    `string`                  : reference sequence in fasta format
 * --ftype  `string`                  : read file format (fq or fa)
 

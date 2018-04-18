@@ -6,11 +6,13 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
    * **PCR_Error_Correction.pl --CPU 50 --input_list Input_File_List.txt --ftype fq --PE_Single PE --Ref Homo_sapiens_assembly19.fasta --Target target.bed --output Output_Filename --KMER_SIZE 25 --MAQ 20 --Polising_Mode 2** 
 
-2. The output file can be found in your working directory as:
+2. The output files can be found in your working directory as:
 
-   * **PEC_out.bam.XXX**
-   * **BaseFreq.txt.XXX**
-   * **Stats_BaseCalls.txt.XXX** 
+   * **PEC_out.bam.sample_ID**
+   * **BaseFreq.txt.sample_ID**
+   * **Stats_BaseCalls.txt.sample_ID** 
+
+"sample_ID" corresponds to the index id assigned for each sample dataset.
 
 ***
 

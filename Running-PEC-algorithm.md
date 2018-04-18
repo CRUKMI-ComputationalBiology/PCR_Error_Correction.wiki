@@ -4,11 +4,11 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
 1.1 Run PEC software as follow (The details of input parameters can be found at the next section.):
 
-**PCR_Error_Correction.pl --CPU 50 --input1_L1 read_1.fq --input2_L1 read_2.fq --ftype fq --Ref Homo_sapiens_assembly19.fasta --output output_filename --KMER_SIZE 30 __MAQ 15** 
+**PCR_Error_Correction.pl --CPU 50 --input_list Input_File_List.txt --ftype fq --Ref Homo_sapiens_assembly19.fasta --output Output_Filename --KMER_SIZE 30 __MAQ 15** 
 
 1.2 The output file can be found in your working directory as:
 
-**output_filename.bam** 
+**Output_Filename.bam** 
 
 ***
 

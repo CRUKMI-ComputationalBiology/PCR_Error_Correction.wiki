@@ -8,7 +8,9 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
 2. The output file can be found in your working directory as:
 
-   * **Output_Filename.bam** 
+   * **PEC_out.bam.XXX**
+   * **BaseFreq.txt.XXX**
+   * **Stats_BaseCalls.txt.XXX** 
 
 ***
 

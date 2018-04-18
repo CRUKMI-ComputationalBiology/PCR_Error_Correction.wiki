@@ -42,6 +42,8 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
 **Please note input files have to be pair-end reads up to four lanes; at least pair-end read datasets from the single lane is required; the software can accept pair-end read datasets up to four lanes, provided that all fours from same sample**
 
+**Lane** is defined as the basic machine unit for sequencing; The lane reflects the basic independent run of a high-throughput sequencing machine; For Illumina machines, this is the physical sequencing lane. 
+
 The file should have 5 columns, of which descriptions are as follows,
 
    1. 1st column: sample ID
@@ -49,8 +51,6 @@ The file should have 5 columns, of which descriptions are as follows,
    3. 3rd column: the directory where each corresponding file is located within the file system
    4. 4th column: file name of Read1
    5. 5th column: file name of Read2
-
-**Lane**: The basic machine unit for sequencing. The lane reflects the basic independent run of a high-throughput sequencing machine. For Illumina machines, this is the physical sequencing lane. 
 
 ***
 

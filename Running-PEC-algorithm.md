@@ -8,11 +8,11 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
 2. The output files can be found in your working directory as:
 
-   * **PEC_out.bam.sample_ID**
-   * **BaseFreq.txt.sample_ID**
-   * **Stats_BaseCalls.txt.sample_ID** 
+   1. **PEC_out.bam.sample_ID**
+   2. **BaseFreq.txt.sample_ID**
+   3. **Stats_BaseCalls.txt.sample_ID** 
 
-"sample_ID" corresponds to the index id assigned for each sample dataset.
+   "**sample_ID**" corresponds to the index id assigned for each sample dataset.
 
 ***
 

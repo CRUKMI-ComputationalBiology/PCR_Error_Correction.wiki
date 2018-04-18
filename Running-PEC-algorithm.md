@@ -33,17 +33,30 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 * --MAQ       `int`                  : cutoff value (default is 10) of mapping quality from BWA aligner
 * --SM        `string`               : Study name for the input dataset 
 
-* --input_list  `string`             : file name including the list of input files (in ascii text file format)
 
-** *Please note input files have to be pair-end reads up to four lanes; at least pair-end read datasets from single lane is required; the software can accept pair-end read datasets up to four lanes**
+* --input_list  `string`             : file name including the list of input files (in ascii text file format)
 
 ***
 
-### 3. Running PEC software using test pair-end read datasets
+### 3. List of input files
 
-3.1 The input pair-end read datasets for run test can be found in TestData/ directory in the main installation directory.
+**Please note input files have to be pair-end reads up to four lanes; at least pair-end read datasets from single lane is required; the software can accept pair-end read datasets up to four lanes.**
 
-3.2 PEC software using test datasets (using 32 processors, 500MB for page size, 10 for mapping quality) can be run as follows:
+The file should have 5 columns, of which descriptions are as follows,
+
+   1. 1st column: sample ID
+   2. 2nd column: lane ID
+   3. 3rd column: the directory where each corresponding file is located within the file system
+   4. 4th column: file name of Read1
+   5. 5th column: file name of Read2
+
+***
+
+### 4. Running PEC software using test pair-end read datasets
+
+4.1 The input pair-end read datasets for run test can be found in TestData/ directory in the main installation directory.
+
+4.2 PEC software using test datasets (using 32 processors, 500MB for page size, 10 for mapping quality) can be run as follows:
 
 **PCR_Error_Correction.pl --CPU 32 --input1_L1 test_pec_R1.fq --input2_L1 test_pec_R2.fq --output "Your_Output_File_Name" --page_size 500 --KMER_SIZE 30 --MAQ 10 --ftype fq --Ref reference_sequence.fasta**
 

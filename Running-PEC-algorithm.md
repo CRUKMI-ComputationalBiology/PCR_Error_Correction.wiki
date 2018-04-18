@@ -4,7 +4,7 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
 1. Run PEC software as follow (See details of input parameters can be found at the next section):
 
-   * **PCR_Error_Correction.pl --CPU 50 --input_list Input_File_List.txt --ftype fq --PE_Single PE --Ref Homo_sapiens_assembly19.fasta --Target target.bed --output Output_Directory --KMER_SIZE 25 --MAQ 20 --Polising_Mode 2** 
+   * **PCR_Error_Correction.pl --CPU `50` --input_list `Input_File_List.txt` --ftype `fq` --PE_Single `PE` --Ref `Homo_sapiens_assembly19.fasta` --Target `target.bed` --output `Output_Directory` --KMER_SIZE `25` --MAQ `10` --Polising_Mode `2`** 
 
 2. The output files can be found in your working directory as:
 
@@ -25,26 +25,15 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 * --CPU    `int`                     : number of processes
 * --output `string`                  : output directory where output files are saved
 * --Ref    `string`                  : reference sequence in fasta format
+* --Target `string`                  : target region of sequencing in bed file format
 * --ftype  `string`                  : read file format (fq or fa)
-
+* --Polising_Mode `int`              : Error Polishing mode (1 or 2)
 * --page_size `int`                  : size of memory (in Mbytes, default is 1024) allocation of MapReduce C++ object
 * --KMER_SIZE `int`                  : k-mer size for sequence assembly step in PEC algorithm (default is 30)
 * --MAQ       `int`                  : cutoff value (default is 10) of mapping quality from BWA aligner
-* --SM        `string`               : sample name for the input dataset 
+* --SM        `string`               : Study name for the input dataset 
 
-
-
-* --input1_L1 `string`               : input filename of read1 from first lane of NGS machine
-* --input2_L1 `string`               : input filename of read2 from first lane of NGS machine
-
-* --input1_L2 `string`               : input filename of read1 from second lane of NGS machine
-* --input2_L2 `string`               : input filename of read2 from second lane of NGS machine
-
-* --input1_L3 `string`               : input filename of read1 from third lane of NGS machine
-* --input2_L3 `string`               : input filename of read2 from third lane of NGS machine
-
-* --input1_L4 `string`               : input filename of read1 from fourth lane of NGS machine
-* --input2_L4 `string`               : input filename of read2 from fourth lane of NGS machine
+* --input_list  `string`             : file name including the list of input files (in ascii text file format)
 
 ** *Please note input files have to be pair-end reads up to four lanes; at least pair-end read datasets from single lane is required; the software can accept pair-end read datasets up to four lanes**
 

@@ -28,7 +28,7 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 * --Target `string`                  : target region of sequencing in bed file format
 * --ftype  `string`                  : read file format (fq or fa)
 * --Polising_Mode `int`              : Error Polishing mode (1 for "OFF", 2 for "ON"; defauly is 1)
-* --page_size `int`                  : size of memory (in Mbytes, default is 1024) allocation of MapReduce C++ object
+* --page_size `int`                  : size of memory allocation of MapReduce C++ object (in Mbytes, default is 1024)
 * --KMER_SIZE `int`                  : k-mer size for sequence assembly step in PEC algorithm (default is 30)
 * --MAQ       `int`                  : cutoff value (default is 10) of mapping quality from BWA aligner
 * --SM        `string`               : Study name for the input dataset 

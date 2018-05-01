@@ -46,11 +46,11 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
 The file should have 5 columns, of which descriptions are as follows,
 
-   1. 1st column: `sample ID`
-   2. 2nd column: `lane ID`
-   3. 3rd column: `the directory where each corresponding file is located within the file system`
-   4. 4th column: `file name of Read1`
-   5. 5th column: `file name of Read2`
+   1. 1st column: `Sample ID`
+   2. 2nd column: `Lane ID`
+   3. 3rd column: `Directory of each corresponding file location within your file system`
+   4. 4th column: `Filename of Read1`
+   5. 5th column: `Filename of Read2`
 
 ***
 

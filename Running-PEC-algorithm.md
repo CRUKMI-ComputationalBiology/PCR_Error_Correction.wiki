@@ -60,7 +60,7 @@ The file should have 5 columns, of which descriptions are as follows,
 
 4.2 PEC software using test datasets (using 32 processors, 500MB for page size, 10 for mapping quality) can be run as follows:
 
-**PCR_Error_Correction.pl --CPU `32` --input `input_list.txt` --output `Your_Output_Directory` --page_size `500` --KMER_SIZE `30` --MAQ `10` --ftype `fq` --Ref `reference_sequence.fasta` --Target `target.bet`**
+**PCR_Error_Correction.pl --CPU `32` --input `input_list.txt` --output `Your_Output_Directory` --page_size `500` --KMER_SIZE `30` --MAQ `10` --ftype `fq` --Ref `reference_sequence.fasta` --Target `target.bed`**
 
 ** Please note this test run requires about 85 GB of memory in each compute node.
 

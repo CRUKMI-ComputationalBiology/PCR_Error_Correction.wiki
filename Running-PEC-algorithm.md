@@ -32,7 +32,7 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 * --KMER_SIZE `int`                  : k-mer size for sequence assembly step in PEC algorithm (default is 30)
 * --MAQ       `int`                  : cutoff value (default is 10) of mapping quality from BWA aligner
 * --SM        `string`               : Study name for the input dataset 
-* --PE_Single `string`               : Pair-End reads (PE) or Single-end reads (Single) (default is PE)
+* --PE_Single `string`               : Pair-End reads `PE` or Single-end reads `Single` (default is PE)
 
 
 * --input_list  `string`             : file name including the list of input files (in ascii text file format)

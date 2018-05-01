@@ -57,3 +57,13 @@ This will do the installation, provided that you have successfully installed zli
 To remove the installed execute file and compiled object files, simple type and run the following command:
 
 **make clean**
+
+## 4 Setup the mpi command in main script
+
+If you are using any mpirun commands other than `mpirun`, change the mpirun command in the 45-46th lines within the main run script. In 45th line of main script (PCR_Error_Correction.pl), assign the mpirun command of your system. The default setup is as follows,
+
+`my $MPI_Command_main = "mpirun";`
+
+In 46th line of main script, assign any partamters for the mpirun command. The default is empty as follows,
+
+`my $MPI_Command_misc = "";`

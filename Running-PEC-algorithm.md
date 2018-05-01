@@ -12,7 +12,7 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
    2. **BaseFreq.txt.sample_ID**
    3. **Stats_BaseCalls.txt.sample_ID** 
 
-   "**sample_ID**" corresponds to the index id assigned for each sample dataset.
+   "**sample_ID**" corresponds to the index_id assigned for each sample dataset.
 
 ***
 

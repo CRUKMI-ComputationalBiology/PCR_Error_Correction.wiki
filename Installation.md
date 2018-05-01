@@ -60,7 +60,7 @@ To remove the installed execute file and compiled object files, simple type and 
 
 ## 4 Setup the mpi command in main script
 
-If you are using any mpirun commands other than `mpirun`, change the mpirun command in the 45-46th lines within the main run script. In 45th line of main script (PCR_Error_Correction.pl), assign the mpirun command of your system. The default setup is as follows,
+If you are using any mpirun commands other than `mpirun`, change the mpirun command in the 45-46th lines within the main run script (PCR_Error_Correction.pl). In 45th line of main script, assign the mpirun command of your system. The default setup is as follows,
 
 `my $MPI_Command_main = "mpirun";`
 

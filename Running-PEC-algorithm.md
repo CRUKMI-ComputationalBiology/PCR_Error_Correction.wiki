@@ -58,7 +58,7 @@ The file should have 5 columns, of which descriptions are as follows,
 
 4.1 The input pair-end read datasets for run test can be found in TestData/ directory in the main installation directory.
 
-4.2 PEC software using test datasets (using 4 processors, 1024MB for page size, 10 for mapping quality) can be run as follows:
+4.2 PEC software using test datasets (using 4 processors, 1024MB for page size, 10 for the cutoff value of mapping quality) can be run as follows:
 
 **PCR_Error_Correction.pl --CPU `4` --input `Full_file_path_directory/input_list.txt` --output `Your_Output_Directory` --page_size `1024` --KMER_SIZE `30` --MAQ `10` --Ref `Full_file_path_directory/reference_sequence.fasta` --Target `Full_file_path_directory/target.bed`**
 

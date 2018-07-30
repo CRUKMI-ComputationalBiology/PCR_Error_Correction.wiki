@@ -28,9 +28,7 @@ This will create the following directory on your working directory, _PCR_Error_C
 
 ## 3 Compiling the code
 
-Before compiling the MapReduce-Inchworm code, you have to modify one of Makefiles to locate the include directory and library file for MapReduce-MPI C++ library. The location of the Makefile is located at **PEC_MapReduce/Makefile.mpicc**.
-
-Simply type and run the following command:
+Simply type and run the following command on the software installation directory:
 
 **make**
 

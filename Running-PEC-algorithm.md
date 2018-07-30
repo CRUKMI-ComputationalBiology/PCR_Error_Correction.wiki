@@ -4,7 +4,7 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
 1. Run PEC software as follow (See details of input parameters can be found at the next section):
 
-   * **PCR_Error_Correction.pl --CPU `50` --input_list `Input_File_List.txt` --ftype `fq` --PE_Single `PE` --Ref `Homo_sapiens_assembly19.fasta` --Target `target.bed` --output `Output_Directory` --KMER_SIZE `25` --MAQ `10` --Polising_Mode `2`** 
+   * **PCR_Error_Correction.pl --CPU `50` --input_list `Input_File_List.txt` --PE_Single `PE` --Ref `Homo_sapiens_assembly19.fasta` --Target `target.bed` --output `Output_Directory` --KMER_SIZE `25` --MAQ `10` --Polising_Mode `2`** 
 
 2. The output files can be found in your working directory as:
 
@@ -26,7 +26,6 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 * --output `string`                  : output directory where output files are saved
 * --Ref    `string`                  : reference sequence in fasta format
 * --Target `string`                  : target region of sequencing in bed file format
-* --ftype  `string`                  : read file format (fq or fa)
 * --Polising_Mode `int`              : Error Polishing mode (1 for "OFF", 2 for "ON"; default is 1)
 * --page_size `int`                  : size of memory allocation of MapReduce C++ object (in Mbytes, default is 1024)
 * --KMER_SIZE `int`                  : k-mer size for sequence assembly step in PEC algorithm (default is 30)
@@ -47,8 +46,8 @@ PEC is run via the perl script: '**PCR_Error_Correction.pl**' found in the main 
 
 The file should have 5 columns, of which descriptions are as follows,
 
-   1. 1st column: `Sample ID`
-   2. 2nd column: `Lane ID`
+   1. 1st column: `Sample_ID`
+   2. 2nd column: `Lane_ID`
    3. 3rd column: `Directory of each corresponding file location within your file system`
    4. 4th column: `Filename of Read1`
    5. 5th column: `Filename of Read2`
@@ -61,7 +60,7 @@ The file should have 5 columns, of which descriptions are as follows,
 
 4.2 PEC software using test datasets (using 32 processors, 500MB for page size, 10 for mapping quality) can be run as follows:
 
-**PCR_Error_Correction.pl --CPU `32` --input `input_list.txt` --output `Your_Output_Directory` --page_size `500` --KMER_SIZE `30` --MAQ `10` --ftype `fq` --Ref `reference_sequence.fasta` --Target `target.bed`**
+**PCR_Error_Correction.pl --CPU `32` --input `input_list.txt` --output `Your_Output_Directory` --page_size `500` --KMER_SIZE `30` --MAQ `10` --Ref 'reference_sequence.fasta' --Target `target.bed`**
 
 ** Please note this test run requires about 85 GB of memory in each compute node.
 

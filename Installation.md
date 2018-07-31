@@ -4,7 +4,7 @@ _PEC_ algorithm require open-mpi version 1.6.5 to compile and run the code. You 
 
 For MacOS user, open-mpi can be installed using Homebrew:
 
-brew install open-mpi
+``brew install open-mpi
 
 sudo chown -R 'your_ID':admin /usr/local/bin
 

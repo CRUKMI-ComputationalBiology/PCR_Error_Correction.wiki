@@ -3,9 +3,13 @@
 _PEC_ algorithm require open-mpi version 1.6.5 to compile and run the code. You must install the the library from [download page](https://www.open-mpi.org/software/ompi/v1.6/) in your system.
 
 For MacOS user, open-mpi can be installed using Homebrew:
+
 brew install open-mpi
+
 sudo chown -R 'your_ID':admin /usr/local/bin
+
 sudo chown -R 'your_ID':admin /usr/local/share
+
 brew link open-mpi
 
 

@@ -54,9 +54,9 @@ The file should have 5 columns, of which descriptions are as follows,
 
 ***
 
-### 4. Running PEC software using the provide test datasets
+### 4. Running PEC software using the provided test datasets
 
-4.1 The input pair-end read datasets for run test can be found in TestData/ directory in the main installation directory.
+4.1 The input pair-end read datasets for run test can be found in 'Your_PEC_Installation_Directory'/TestData as within the main installation directory.
 
 4.2 PEC software using test datasets (using 4 processors, 1024MB for page size, 10 for the cutoff value of mapping quality) can be run as follows:
 

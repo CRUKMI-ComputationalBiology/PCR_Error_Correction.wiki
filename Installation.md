@@ -1,38 +1,36 @@
 ## 1. Installation of dependent libraries and application softwares
 ### 1.1 Open MPI Library
-_PEC_ algorithm require open-mpi version 1.6.5 to compile and run the code. You must install the the library from [download page](https://www.open-mpi.org/software/ompi/v1.6/) in your system.
+* _PEC_ algorithm require open-mpi version 1.6.5 to compile and run the code. You must install the the library from [download page](https://www.open-mpi.org/software/ompi/v1.6/) in your system.
 
-For macOS user, open-mpi can be installed using Homebrew:
+* For macOS user, open-mpi can be installed using Homebrew:
 
-* brew install open-mpi
+  * `brew install open-mpi`
 
-* sudo chown -R 'your_ID':admin /usr/local/bin
+  * `sudo chown -R 'your_ID':admin /usr/local/bin`
 
-* sudo chown -R 'your_ID':admin /usr/local/share
+  * `sudo chown -R 'your_ID':admin /usr/local/share`
 
-* brew link open-mpi
-
-
+  *  `brew link open-mpi`
 
 __Please note PEC software and MapReduce-MPI C++ Library were successfully compiled using intel MPI compiler as well.__
 
 ### 1.2 Burrows-Wheeler Aligner (BWA)
 
-_PEC_ algorithm utilizes BWA (http://bio-bwa.sourceforge.net/) to identify the PCR duplicates. You must download and install the software on your system.
+* _PEC_ algorithm utilizes BWA (http://bio-bwa.sourceforge.net/) to identify the PCR duplicates. You must download and install the software on your system.
 
-For macOS user, bwa can be installed using Homebrew:
+* For macOS user, bwa can be installed using Homebrew:
 
-* brew install bwa
+  * `brew install bwa`
 
  __Please note the reference genome should be in Fasta format and all the chromosome index should be "1, 2, 3, 4, ...., 21, X, Y, MT" in the header line with ">"__.
 
 ### 1.3 samtools
 
-_PEC_ algorithm utilizes SAMtools (http://samtools.sourceforge.net/) at the last step for the output in bam format. You must download and install the software on your system.
+* _PEC_ algorithm utilizes SAMtools (http://samtools.sourceforge.net/) at the last step for the output in bam format. You must download and install the software on your system.
 
-For macOS user, samtools can be installed using Homebrew:
+* For macOS user, samtools can be installed using Homebrew:
 
-* brew install samtools
+   * `brew install samtools`
 
 ***
 

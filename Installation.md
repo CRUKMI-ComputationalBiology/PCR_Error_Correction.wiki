@@ -2,7 +2,7 @@
 ### 1.1 Open MPI Library
 _PEC_ algorithm require open-mpi version 1.6.5 to compile and run the code. You must install the the library from [download page](https://www.open-mpi.org/software/ompi/v1.6/) in your system.
 
-For MacOS user, open-mpi can be installed using Homebrew:
+For macOS user, open-mpi can be installed using Homebrew:
 
 * brew install open-mpi
 
@@ -20,7 +20,7 @@ __Please note PEC software and MapReduce-MPI C++ Library were successfully compi
 
 _PEC_ algorithm utilizes BWA (http://bio-bwa.sourceforge.net/) to identify the PCR duplicates. You must download and install the software on your system.
 
-For MacOS user, bwa can be installed using Homebrew:
+For macOS user, bwa can be installed using Homebrew:
 
 * brew install bwa
 
@@ -30,7 +30,7 @@ For MacOS user, bwa can be installed using Homebrew:
 
 _PEC_ algorithm utilizes SAMtools (http://samtools.sourceforge.net/) at the last step for the output in bam format. You must download and install the software on your system.
 
-For MacOS user, samtools can be installed using Homebrew:
+For macOS user, samtools can be installed using Homebrew:
 
 * brew install samtools
 
